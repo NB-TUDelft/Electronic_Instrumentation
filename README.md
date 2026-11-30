@@ -177,7 +177,10 @@ Recommended workflow:
 
 ## Log book entries
 
-Log book entries live at `book/manuals/weekN/<n.m>_<Title>_logbook.typ`.
+Log book entries live at `book/manuals/weekN/<n.m>_<Title>_logbook.typ`. Each
+is open-ended (one titled, empty box per task). The earlier guided version of
+each entry stays beside it as `<n.m>_<Title>_logbook_old.typ` and is offered
+as `Entry n.m (old)`.
 Students open each entry in the editor built into this book, either from the
 **Log book** download menu on its manual page or from the **Log books** page.
 They can type, draw, and add photos there. Their work is saved in the browser,

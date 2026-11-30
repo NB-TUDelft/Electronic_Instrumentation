@@ -1,77 +1,37 @@
-#import "../tpl/logbook_common.typ": *
+#import "../tpl/logbook_open.typ": *
 
 #show: logbook.with(
   title: "Log Book Entry 2.2",
   subtitle: "NB2420 Electronic Instrumentation " + sym.dot.c + " Manual 2.2 " + sym.dot.c + " Timed acquisitions",
+  prep_height: 85pt,
 )
 
-#field_row(
-  [Prepared code file (Task S1):], line_field("s1_code_ref"),
-)
-
-#section("TIMING ACCURACY", note: "Tasks A1, I1, C1")
-#prompt[Predict for 100 readings with a 50 ms target interval. Measure duration from the first reading to the last.]
-#v(4pt)
-
-#table(
-  columns: (2fr, 1fr, 1fr, auto), align: horizon,
-  table.header([*Parameter*], [*Predicted*], [*Measured*], [*Unit*]),
-  [First-to-last duration], line_field("dur_pred"), line_field("dur_meas"), [s],
-  [Sampling interval (target)], line_field("int_pred"), line_field("int_meas"), [ms],
-  [Minimum measured interval], line_field("min_pred"), line_field("min_meas"), [ms],
-  [Maximum measured interval], line_field("max_pred"), line_field("max_meas"), [ms],
-  [Average measured interval], line_field("avg_pred"), line_field("avg_meas"), [ms],
-  [Interval range (maximum $-$ minimum)], line_field("jit_pred"), line_field("jit_meas"), [ms],
-)
-#v(3pt)
-#field_row(
-  [Timing function used (`ticks_ms` or `ticks_us`), and why:], line_field("ticks_choice"),
-  [Maximum timing error as a % of the 50 ms target:], line_field("err_pct"),
-)
-
-#v(6pt)
-#section("SAMPLING RATE LIMITS", note: "Tasks A2, I2, I4, C2")
-#let sr(id, sig, f) = (
-  sig, f, line_field(id + "_req"), line_field(id + "_ach"), line_field(id + "_ok"),
-)
-#table(
-  columns: (1.4fr, 0.7fr, 1.2fr, 1.2fr, 0.9fr), align: horizon,
-  table.header(
-    [*Signal type*], [*Test $f$ [Hz]*],
-    [*Minimum required rate [Hz]*], [*Achieved rate [Hz]*], [*Sufficient?*],
-  ),
-  ..sr("s_pot", [Potentiometer (slow)], [Not periodic]),
-  ..sr("s_50", [Sine wave], [50]),
-  ..sr("s_100", [Sine wave], [100]),
-  ..sr("s_300", [Sine wave], [300]),
-)
-#v(3pt)
-#prompt[Do the sine-wave measurements meet the timing checks? What is the highest tested frequency whose ADC trace agrees with the scope?]
-#line_field("limit_note")
+#section("ANTICIPATE")
+#topic([Task A1: Timing precision], "a1", height: 110pt)
+#topic([Task A2: Sampling rate and signal representation], "a2", height: 110pt)
+#topic([Task A3: Data storage and measurement strategy], "a3", height: 110pt)
+#topic([Task A4: Frequency sweep planning], "a4", height: 110pt)
 
 #pagebreak()
-#section("SWEEP AND CONCLUSIONS", note: "Tasks A4, I3, I4, C3")
+#section("SIMULATE")
+#topic([Task S1: Prepare and check your code], "s1", height: 140pt)
 
-#subsection([Frequency sweep], note: [10 Hz to 300 Hz, 1000 samples per point at a 0.2 ms target interval])
-#v(3pt)
-#field_row(
-  [Helper amplitude setting [Vpp]:], line_field("i3_helper_vpp"),
-  [Scope picture (Task I3):], line_field("i3_scope_capture"),
-)
-#v(3pt)
-#prompt[For each setting, record the scope frequency, voltage range and peak-to-peak voltage. Do the same for signal measured by the ADC from Task I4:]
-#area("i3_scope_range", height: 62pt)
-#v(3pt)
-#field_row(
-  [Do the ADC and scope voltages agree?], line_field("sweep_const"),
-  [Frequency with the largest ADC/scope difference:], line_field("sweep_dev"),
-  [How would you check the settling time?], line_field("sweep_settle"),
-)
-#v(4pt)
-#prompt[How would you make this sweep more efficient without losing data quality?]
-#area("sweep_opt", height: 44pt)
+#section("FIGURES AND SKETCHES")
+#figure_pair([Figure 1], "figure_1", [Figure 2], "figure_2", height: 170pt)
+
+#pagebreak()
+#section("IMPLEMENT AND INVESTIGATE")
+#topic([Task I1: Setting up a simple timed measurement], "i1", height: 140pt)
+#topic([Task I2: Measuring a slowly changing signal], "i2", height: 140pt)
+#topic([Task I3: Generate and inspect a sine wave], "i3", height: 140pt)
+#topic([Task I4: Acquire a frequency sweep], "i4", height: 140pt)
+
+#pagebreak()
+#section("COMPARE AND CONCLUDE")
+#topic([Task C1: Timing accuracy analysis], "c1", height: 150pt)
+#topic([Task C2: Sampling rate limitations], "c2", height: 150pt)
+#topic([Task C3: Frequency sweep and signal consistency], "c3", height: 150pt)
 
 #closing(
-  graph_prompt: [Plot ADC and scope peak voltages against frequency, or the potentiometer voltage against time.],
-  graph_height: 138pt,
+  reflect_height: 150pt,
 )

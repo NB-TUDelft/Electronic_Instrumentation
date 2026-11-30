@@ -1,67 +1,40 @@
-#import "../tpl/logbook_common.typ": *
+#import "../tpl/logbook_open.typ": *
 
 #show: logbook.with(
   title: "Log Book Entry 5.1",
   subtitle: "NB2420 Electronic Instrumentation " + sym.dot.c + " Manual 5.1 " + sym.dot.c + " Diode circuits",
+  prep_height: 85pt,
 )
 
-#section("PREDICTION, SIMULATION, MEASUREMENT MATRIX", note: "Task C1")
-#prompt[Fill the conduction rule first, from Task B2. A row where prediction and measurement disagree is the useful row, so name the cause rather than smoothing it over.]
-#v(4pt)
+#section("ANTICIPATE")
+#topic([Task A1: Predict the shunt clipper], "a1", height: 92pt)
+#topic([Task A2: Predict the biased clipper], "a2", height: 92pt)
+#topic([Task A3: Trace both bridge current paths], "a3", height: 92pt)
+#topic([Task A4: Choose a smoothing capacitor], "a4", height: 92pt)
+#topic([Task A5: Include the instrument grounds in your bridge], "a5", height: 92pt)
 
-#let dio(id, c, sim: none, meas: none) = (
-  c,
-  line_field(id + "_rule"),
-  line_field(id + "_pred"),
-  if sim == none { line_field(id + "_sim") } else { hint[#sim] },
-  if meas == none { line_field(id + "_meas") } else { hint[#meas] },
-  line_field(id + "_why"),
-)
-#table(
-  columns: (1.1fr, 1fr, 1fr, 1fr, 1fr, 1.2fr), align: horizon,
-  table.header(
-    [*Circuit*], [*Conduction rule*], [*Predicted feature*],
-    [*Simulated feature*], [*Measured feature*], [*Best explanation of mismatch*],
-  ),
-  ..dio("sc1", [Series clipper, 1 V]),
-  ..dio("sh1", [Shunt clipper, 1 V]),
-  ..dio("sh5", [Shunt clipper, 5 V]),
-  ..dio("bias", [Biased clipper]),
-  ..dio("sib", [Silicon bridge], meas: [not built]),
-  ..dio("led", [ALPACA LED bridge], sim: [not simulated]),
-)
+#pagebreak()
+#section("SIMULATE")
+#topic([Task S1: Simulate the shunt clipper and the biased clipper], "s1", height: 140pt)
+#topic([Task S2: Simulate the silicon bridge and the capacitor design], "s2", height: 140pt)
+#topic([Task S3: Simulate the misplaced ground clip], "s3", height: 140pt)
 
-#v(6pt)
-#subsection([Bridge and ripple], note: [Tasks A3, A4, S2, I4])
-#v(3pt)
-#field_row(
-  [Capacitor chosen, and the ripple it should give:], line_field("cap_choice"),
-  [Ripple simulated:], line_field("ripple_sim"),
-  [Load polarity and pulse count observed:], line_field("bridge_obs"),
-)
+#section("FIGURES AND SKETCHES")
+#figure_pair([Figure 1], "figure_1", [Figure 2], "figure_2", height: 170pt)
 
-#v(6pt)
-#subsection([Setup]) #h(6pt) #prompt[Sketch one bridge current path from the source, through two elements, to the load and back. Mark which two conduct.]
-#v(3pt)
-#sketchbox("setup", height: 150pt)
+#pagebreak()
+#section("IMPLEMENT AND INVESTIGATE")
+#topic([Task I1: Build and reconcile the series clipper], "i1", height: 130pt)
+#topic([Task I2: Build and reconcile the shunt clipper], "i2", height: 130pt)
+#topic([Task I3: Build and reconcile the biased clipper], "i3", height: 130pt)
+#topic([Task I4: Build and measure the ALPACA LED bridge], "i4", height: 130pt)
+#topic([Task I5: Check the shared grounds and the bridge measurement], "i5", height: 130pt)
 
-#section("GROUNDS AND CONCLUSIONS", note: "Tasks A5, S3, I5, C1, C2")
-
-#subsection([Shared grounds], note: [Tasks S3 and I5])
-#v(3pt)
-#field_row(
-  [What changed when the ground clip moved:], line_field("gnd_change"),
-  [Device-model difference or grounding fault? How you told them apart:], line_field("gnd_diag"),
-)
-
-#v(6pt)
-#subsection([C1 Reading the matrix]) #h(6pt) #prompt[At which currents did the 0.7 V model predict your measurement well? The series and shunt clippers share a diode and a resistor, so name what decides the shape. Why do the LED bridge and the silicon bridge share a topology but not a waveform?]
-#area("c1", height: 66pt)
-
-#v(4pt)
-#subsection([C2 TA check-off]) #h(6pt) #prompt[State one condition under which the 0.7 V model is adequate and one under which it is not, citing your own rows above.]
-#area("c2", height: 54pt)
+#pagebreak()
+#section("COMPARE AND CONCLUDE")
+#topic([Task C1: Prediction, simulation, measurement matrix], "c1", height: 150pt)
+#topic([Task C2: TA check-off], "c2", height: 150pt)
 
 #closing(
-  graph: false,
+  reflect_height: 150pt,
 )

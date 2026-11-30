@@ -18,9 +18,10 @@ bench (IC), matching the split in section 2.
 
 | Path | What it is |
 | --- | --- |
-| `book/manuals/tpl/logbook_common.typ` | Guided shared scaffolding: field helpers, image boxes, the Preparation block with support questions, and the closing block with Reflection questions. It sits with the other shared templates (see Shared templates under Authoring). |
-| `book/manuals/tpl/logbook_open.typ` | Open-ended shared scaffolding: field helpers, image boxes, `open_section`, `topic`, `open_figure`, `figure_pair`, and empty Preparation and Reflection blocks with titles only (no support questions or cross-exercise task notes), used in Week 4 with one title and empty box per exercise so students decide on their own what to record. |
-| `book/manuals/weekX/<week>.<manual>_<snake>_logbook.typ` | One entry. Holds only the manual-specific middle. |
+| `book/manuals/tpl/logbook_common.typ` | Guided shared scaffolding: field helpers, image boxes, the Preparation block with support questions, and the closing block with Reflection questions. Only the `_old` entries use it now. It sits with the other shared templates (see Shared templates under Authoring). |
+| `book/manuals/tpl/logbook_open.typ` | Open-ended shared scaffolding: field helpers, image boxes, `open_section`, `topic`, `open_figure`, `figure_pair`, and empty Preparation and Reflection blocks with titles only (no support questions or cross-exercise task notes). Every default entry uses it, with one title and empty box per exercise, so students decide on their own what to record. |
+| `book/manuals/weekX/<week>.<manual>_<snake>_logbook.typ` | The default entry, open-ended. Holds only the manual-specific middle. |
+| `book/manuals/weekX/<week>.<manual>_<snake>_logbook_old.typ` | The earlier guided entry of the same manual, kept beside the default one and offered as a second `{typst}` block labelled `Entry X.Y (old)`. It imports `logbook_common.typ`. The Week 4 ones were restored from the commit before the open-ended refactor (`3f1f40e`). |
 | `book/_build/typst-build/` | Compiled output and its cache. Never in the source tree, never committed. |
 
 Entries are compiled at build time by
@@ -98,9 +99,20 @@ saves their work in the browser under the storage name and key pattern in
 overview, and copies the editor bundle into the HTML, so an entry only has
 to work in this build.
 
-1. **Read that manual's Compare and Conclude section first.** The middle of the
-   entry must mirror its tables, because those tables are what the entry exists
-   to collect. Do not paste a generic predicted / simulated / measured grid.
+The default entry is **open-ended** (`logbook_open.typ`): one titled, empty box
+per task (`Task A1` to `Task C3`), grouped under ANTICIPATE, SIMULATE,
+FIGURES AND SKETCHES, IMPLEMENT AND INVESTIGATE, and COMPARE AND CONCLUDE, one
+phase per A4 side, so students decide what to record. Use the task titles from
+the manual headings, leave out the Background tasks, and tune the box heights
+so each phase still fits its page (check the compiled page count). Points 1, 3
+and 4 below describe the guided style, which survives in the `_old` entries.
+When you add a new entry, write the open-ended one, and add a guided `_old` one
+only if the maintainer asks for it.
+
+1. **Read that manual's Compare and Conclude section first.** In a guided
+   entry the middle must mirror its tables, because those tables are what the
+   entry exists to collect. Do not paste a generic predicted / simulated /
+   measured grid.
 2. Keep to **2 or 3 A4 sides**. Three is the normal size.
 3. Respect what the manual actually has. Manual 2.1 has no Simulate task, so it
    has no simulated column, and its C2 is a troubleshooting reflection rather
@@ -111,31 +123,36 @@ to work in this build.
 5. **Name and place the file exactly.** It is
    `book/manuals/weekN/<n.m>_<Title_with_underscores>_logbook.typ`, directly in
    the week folder of its number (3.2 goes in `week3/`), with no spaces, and
-   one file per number. The integrated editor takes its save key from that
-   number with `typst_render_editor.key_pattern`, and the build check refuses
+   one file per number. The earlier guided version of an entry sits beside it
+   as `<n.m>_<Title_with_underscores>_logbook_old.typ`, with its own `{typst}`
+   block labelled `Entry n.m (old)` in the same manual cell. The integrated
+   editor takes its save key from that number with
+   `typst_render_editor.key_pattern`; an `_old` file keeps its whole stem as key
+   so it saves apart from the default entry, and the build check refuses
    anything else. To renumber an entry that students have already started,
    add an old-to-new mapping under `typst_render_editor.aliases` first, so
    their saved work follows the entry.
-6. Import the matching shared scaffolding and supply only the middle. For a
-   guided entry, `logbook_common.typ` adds the standard Preparation questions
-   and one shared response box below the identity fields, and `closing` adds
-   the standard Reflection questions and one shared response box:
-
-```typ
-#import "../tpl/logbook_common.typ": *
-#show: logbook.with(title: "Log Book Entry X.Y", subtitle: "...")
-// manual-specific tables here
-#closing()
-```
-
-   For an open-ended entry with one title and empty box per exercise (no
-   support questions and no cross-exercise references combining multiple tasks,
-   as in Week 4), import `logbook_open.typ` instead:
+6. Import the matching shared scaffolding and supply only the middle. For the
+   default open-ended entry, with one title and empty box per exercise (no
+   support questions and no cross-exercise references combining multiple tasks),
+   import `logbook_open.typ`:
 
 ```typ
 #import "../tpl/logbook_open.typ": *
 #show: logbook.with(title: "Log Book Entry X.Y", subtitle: "...")
 // one #topic([Task ...], "<id>") per exercise, grouped by phase
+#closing()
+```
+
+   For a guided entry (the `_old` ones), `logbook_common.typ` adds the standard
+   Preparation questions and one shared response box below the identity fields,
+   and `closing` adds the standard Reflection questions and one shared response
+   box:
+
+```typ
+#import "../tpl/logbook_common.typ": *
+#show: logbook.with(title: "Log Book Entry X.Y", subtitle: "...")
+// manual-specific tables here
 #closing()
 ```
 

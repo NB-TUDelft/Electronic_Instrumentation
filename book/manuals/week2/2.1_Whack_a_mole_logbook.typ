@@ -1,56 +1,31 @@
-#import "../tpl/logbook_common.typ": *
+#import "../tpl/logbook_open.typ": *
 
 #show: logbook.with(
   title: "Log Book Entry 2.1",
   subtitle: "NB2420 Electronic Instrumentation " + sym.dot.c + " Manual 2.1 " + sym.dot.c + " Whack-a-mole",
+  prep_height: 85pt,
 )
 
-#section("BUILD AND INVESTIGATE", note: "Tasks A1, A2, I1 to I5. This manual has no simulate task.")
+#section("ANTICIPATE")
+#topic([Task A1: Connecting an LED to a button in pull-up vs pull-down configuration], "a1", height: 110pt)
+#topic([Task A2: Using digital input/output pins to implement more advanced behaviour], "a2", height: 110pt)
 
-#subsection([Pull configuration], note: [Tasks A1, A2 and I1])
-#v(3pt)
-#table(
-  columns: (1.1fr, 1fr, 1fr, 1fr, 1fr), align: horizon,
-  table.header(
-    [*Configuration*],
-    [*Pin, not pressed* \ #text(size: 7pt, weight: "regular")[predicted]],
-    [*Pin, pressed* \ #text(size: 7pt, weight: "regular")[predicted]],
-    [*Pin, not pressed* \ #text(size: 7pt, weight: "regular")[measured]],
-    [*Pin, pressed* \ #text(size: 7pt, weight: "regular")[measured]],
-  ),
-  [Pull-up], line_field("pu_np_pred"), line_field("pu_p_pred"), line_field("pu_np_meas"), line_field("pu_p_meas"),
-  [Pull-down], line_field("pd_np_pred"), line_field("pd_p_pred"), line_field("pd_np_meas"), line_field("pd_p_meas"),
-)
-#v(3pt)
-#prompt[Which way round did the LED have to go before it lit, and how did you know?]
-#line_field("led_orientation")
+#section("FIGURES AND SKETCHES")
+#figure_pair([Figure 1], "figure_1", [Figure 2], "figure_2", height: 170pt)
 
-#v(6pt)
-#subsection([Game features]) #h(6pt) #prompt[Tick what your game does, and name the pins you used.]
-#v(3pt)
-#grid(
-  columns: (auto, 1.1fr, auto, 1fr), column-gutter: 6pt, row-gutter: 7pt, align: horizon,
-  check("f_led"), [LED lights on a button press], [Input pin(s):], line_field("pins_in", height: 14pt),
-  check("f_random"), [Moles appear in a random hole], [Output pin(s):], line_field("pins_out", height: 14pt),
-  check("f_score"), [Score counts a successful hit], [Reaction time measured:], line_field("react", height: 14pt),
-  check("f_timing"), [Game ends after a set time], [Rounds per game:], line_field("rounds", height: 14pt),
-)
-
-#v(6pt)
-#subsection([Troubleshooting log], note: [Task C2. This table is the point of the manual, so fill it as you go, not afterwards.])
-#v(3pt)
-#let tr(i) = (line_field("sym" + str(i)), line_field("cause" + str(i)), line_field("fix" + str(i)))
-#table(
-  columns: (1fr, 1fr, 1fr), align: horizon,
-  table.header([*Symptom you saw*], [*Cause you found*], [*What fixed it*]),
-  ..tr(1), ..tr(2), ..tr(3), ..tr(4),
-)
-
-#v(6pt)
 #pagebreak()
-#subsection([C1 Pull configuration and LEDs]) #h(6pt) #prompt[How must an LED be connected to light? What does a pin read when the button is not pressed, pull-up and pull-down? Why is the resistor necessary? If the LED lights on release rather than press, what does that tell you?]
-#area("c1", height: 74pt)
+#section("IMPLEMENT AND INVESTIGATE")
+#topic([Task I1: Seeing the button in action], "i1", height: 130pt)
+#topic([Task I2: Connecting the digital input and output pins], "i2", height: 130pt)
+#topic([Task I3: Implementing logic for one button and one LED], "i3", height: 130pt)
+#topic([Task I4: Scaling up (random LED, 10 times)], "i4", height: 130pt)
+#topic([Task I5: Extra functionalities], "i5", height: 130pt)
+
+#pagebreak()
+#section("COMPARE AND CONCLUDE")
+#topic([Task C1: Pull-up/pull-down configuration and LEDs], "c1", height: 150pt)
+#topic([Task C2: Reflect on troubleshooting steps and skills you developed], "c2", height: 150pt)
 
 #closing(
-  graph: false,
+  reflect_height: 150pt,
 )
