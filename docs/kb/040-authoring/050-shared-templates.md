@@ -65,11 +65,19 @@ entry:
 #import "../tpl/logbook_common.typ": *
 ```
 
-`logbook_common.typ` is the scaffolding every entry uses (see Log book entries
-under Log books). A new shared piece goes in its own `.typ` file in `tpl/` and
-is imported the same way. Paths inside a template resolve from the template's
-own folder. Paths that start with `/` resolve from `book/`, which is how
-`logbook_common.typ` reaches `/_typst_lib/capture_field.typ`.
+or, for an open-ended entry with only section titles and empty fields:
+
+```typ
+#import "../tpl/logbook_open.typ": *
+```
+
+`logbook_common.typ` is the guided scaffolding (Preparation questions,
+Reflection questions, and prompt helpers), and `logbook_open.typ` is the
+open-ended scaffolding without support questions or task notes (see Log book
+entries under Log books). A new shared piece goes in its own `.typ` file in
+`tpl/` and is imported the same way. Paths inside a template resolve from the
+template's own folder. Paths that start with `/` resolve from `book/`, which is
+how both templates reach `/_typst_lib/capture_field.typ`.
 
 ## Rebuilding after a template change
 

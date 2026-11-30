@@ -26,7 +26,8 @@ Use this repository to:
 │   └── manuals/
 │       ├── tpl/                    # Shared templates, never listed in the TOC
 │       │   ├── how_to_work.md      # How To Work admonition, pulled in with {include}
-│       │   └── logbook_common.typ  # Shared parts of every log book entry
+│       │   ├── logbook_common.typ  # Guided scaffolding for log book entries
+│       │   └── logbook_open.typ    # Open-ended scaffolding (titles and empty fields only)
 │       ├── intros/                 # Introductory equipment and tooling manuals
 │       │   ├── EI_manual_intros.md
 │       │   ├── *.ipynb

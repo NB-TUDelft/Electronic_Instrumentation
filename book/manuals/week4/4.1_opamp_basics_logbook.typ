@@ -1,69 +1,42 @@
-#import "../tpl/logbook_common.typ": *
+#import "../tpl/logbook_open.typ": *
 
 #show: logbook.with(
   title: "Log Book Entry 4.1",
   subtitle: "NB2420 Electronic Instrumentation " + sym.dot.c + " Manual 4.1 " + sym.dot.c + " Opamp basics",
+  prep_height: 85pt,
 )
 
-#section("THREE CONFIGURATIONS", note: "Tasks A1, A3, A5, I1, I4, I5, C1")
-#prompt[The side-by-side view is the point. Each column tells you when to reach for that topology.]
-#v(4pt)
+#section("ANTICIPATE")
+#topic([Task A1: Derive non-inverting gain from the virtual short], "a1", height: 84pt)
+#topic([Task A2: Identify buffer behavior from the limiting cases], "a2", height: 84pt)
+#topic([Task A3: Derive inverting gain with a virtual ground], "a3", height: 84pt)
+#topic([Task A4: Compare input impedance across configurations], "a4", height: 84pt)
+#topic([Task A5: Predict transimpedance gain and polarity], "a5", height: 84pt)
 
-#let prop(id, label) = (label, line_field(id + "_ni"), line_field(id + "_inv"), line_field(id + "_ti"))
-#table(
-  columns: (1.1fr, 1fr, 1fr, 1fr), align: horizon,
-  table.header([*Property*], [*Non-inverting*], [*Inverting*], [*Transimpedance*]),
-  ..prop("gain", [Gain formula]),
-  ..prop("invar", [Input variable (V or I)]),
-  ..prop("zin", [Input impedance]),
-  ..prop("zout", [Output impedance]),
-  ..prop("phase", [Phase $U_"out"$ vs $U_"in"$]),
-  ..prop("use", [Typical use case]),
-)
-
-#v(6pt)
-#subsection([Predicted, simulated, measured gain], note: [Task C2])
-#v(3pt)
-#let gn(id, c) = (c, line_field(id + "_pred"), line_field(id + "_sim"), line_field(id + "_meas"), line_field(id + "_disc"))
-#table(
-  columns: (1.5fr, 1fr, 1fr, 1fr, 1fr), align: horizon,
-  table.header([*Circuit*], [*Predicted $G$*], [*Simulated $G$*], [*Measured $G$*], [*Discrepancy*]),
-  ..gn("na", [Non-inverting, $R_a slash R_b = 3.3"k" slash 1"k"$]),
-  ..gn("nb", [Non-inverting, $R_a slash R_b = 1"k" slash 3.3"k"$]),
-  ..gn("iv", [Inverting, $R_f slash R_i = 1"k" slash 220$]),
-)
-
-#v(6pt)
-#subsection([Buffer and transimpedance], note: [Tasks I3 and I5])
-#v(3pt)
-#field_row(
-  [Source voltage without the buffer:], line_field("buf_without"),
-  [Source voltage with the buffer:], line_field("buf_with"),
-  [Photodiode $U_"out"$, LED off and on:], line_field("pd_out"),
-  [$R_f$ used, and the current it implies:], line_field("pd_rf"),
-)
-
-#v(6pt)
 #pagebreak()
-#subsection([Saturation], note: [Tasks S1 and S3])
-#v(3pt)
-#field_row(
-  [Input amplitude where the output first clipped:], line_field("clip_in"),
-  [Clipping levels seen, positive and negative:], line_field("clip_levels"),
-  [$I_"in"$ where the transimpedance stage saturated:], line_field("ti_sat"),
-)
+#section("SIMULATE")
+#topic([Task S1: Simulate non-inverting gain and clipping], "s1", height: 132pt)
+#topic([Task S2: Simulate inverting gain and phase], "s2", height: 132pt)
+#topic([Task S3: Simulate transimpedance and saturation], "s3", height: 132pt)
 
-#section("CONCLUSIONS", note: "Tasks C3 and C4")
+#section("FIGURES AND SKETCHES")
+#figure_pair([Figure 1], "figure_1", [Figure 2], "figure_2", height: 205pt)
 
-#v(6pt)
-#subsection([C3 When do you reach for a buffer?]) #h(6pt) #prompt[Use your Task I3 numbers. A gain of 1 sounds useless, so say what it actually buys you.]
-#area("c3", height: 54pt)
+#pagebreak()
+#section("IMPLEMENT AND INVESTIGATE")
+#topic([Task I1: Build and measure the non-inverting amplifier], "i1", height: 124pt)
+#topic([Task I2: Swap resistors and re-measure gain], "i2", height: 100pt)
+#topic([Task I3: Buffer a high-impedance source], "i3", height: 124pt)
+#topic([Task I4: Build and measure the inverting amplifier], "i4", height: 124pt)
+#topic([Task I5: Transimpedance amplifier with a photodiode], "i5", height: 134pt)
 
-#v(4pt)
-#subsection([C4 A one-line design rule for saturation]) #h(6pt) #prompt[Given a supply and a desired output swing, what is the largest input you may apply?]
-#area("c4", height: 46pt)
+#pagebreak()
+#section("COMPARE AND CONCLUDE")
+#topic([Task C1: One table for three configurations], "c1", height: 115pt)
+#topic([Task C2: Predicted, simulated, measured gain], "c2", height: 110pt)
+#topic([Task C3: When do you reach for a buffer?], "c3", height: 95pt)
+#topic([Task C4: A one-line design rule for saturation], "c4", height: 95pt)
 
 #closing(
-  graph_prompt: [Plot $U_"out"$ against $U_"in"$ for one amplifier, or $U_"out"$ against LED drive for the photodiode, and mark where it stops being a straight line.],
-  graph_height: 122pt,
+  reflect_height: 155pt,
 )

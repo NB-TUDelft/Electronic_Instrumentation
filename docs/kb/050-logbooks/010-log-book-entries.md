@@ -18,7 +18,8 @@ bench (IC), matching the split in section 2.
 
 | Path | What it is |
 | --- | --- |
-| `book/manuals/tpl/logbook_common.typ` | Shared scaffolding: field helpers, image boxes, the Preparation block, the closing block. It sits with the other shared templates (see Shared templates under Authoring). |
+| `book/manuals/tpl/logbook_common.typ` | Guided shared scaffolding: field helpers, image boxes, the Preparation block with support questions, and the closing block with Reflection questions. It sits with the other shared templates (see Shared templates under Authoring). |
+| `book/manuals/tpl/logbook_open.typ` | Open-ended shared scaffolding: field helpers, image boxes, `open_section`, `topic`, `open_figure`, `figure_pair`, and empty Preparation and Reflection blocks with titles only (no support questions or cross-exercise task notes), used in Week 4 with one title and empty box per exercise so students decide on their own what to record. |
 | `book/manuals/weekX/<week>.<manual>_<snake>_logbook.typ` | One entry. Holds only the manual-specific middle. |
 | `book/_build/typst-build/` | Compiled output and its cache. Never in the source tree, never committed. |
 
@@ -115,15 +116,26 @@ to work in this build.
    anything else. To renumber an entry that students have already started,
    add an old-to-new mapping under `typst_render_editor.aliases` first, so
    their saved work follows the entry.
-6. Import the shared scaffolding and supply only the middle. The `logbook`
-   wrapper adds the standard Preparation questions and one shared response box
-   below the identity fields. Call `closing` for the standard Reflection
-   questions and one shared response box:
+6. Import the matching shared scaffolding and supply only the middle. For a
+   guided entry, `logbook_common.typ` adds the standard Preparation questions
+   and one shared response box below the identity fields, and `closing` adds
+   the standard Reflection questions and one shared response box:
 
 ```typ
 #import "../tpl/logbook_common.typ": *
 #show: logbook.with(title: "Log Book Entry X.Y", subtitle: "...")
 // manual-specific tables here
+#closing()
+```
+
+   For an open-ended entry with one title and empty box per exercise (no
+   support questions and no cross-exercise references combining multiple tasks,
+   as in Week 4), import `logbook_open.typ` instead:
+
+```typ
+#import "../tpl/logbook_open.typ": *
+#show: logbook.with(title: "Log Book Entry X.Y", subtitle: "...")
+// one #topic([Task ...], "<id>") per exercise, grouped by phase
 #closing()
 ```
 
