@@ -14,7 +14,7 @@ book/                              # Jupyter Book source; this is what gets publ
   _config.yml                      # build configuration
   _toc.yml                         # publication order; every new manual must be listed
   static/                          # global CSS, JS, icons, downloads
-    global.css                     # custom admonition colours and other overrides
+    global.css                     # custom admonition colors and other overrides
   manuals/
     tpl/                           # shared templates: Markdown blocks and Typst log book scaffolding
     intros/                        # equipment and tooling intros (alpaca, breadboard, scope, ...)

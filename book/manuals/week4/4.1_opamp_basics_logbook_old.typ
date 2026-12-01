@@ -53,15 +53,11 @@
   [$I_"in"$ where the transimpedance stage saturated:], line_field("ti_sat"),
 )
 
-#section("CONCLUSIONS", note: "Tasks C3 and C4")
+#section("CONCLUSIONS", note: "Task C3")
 
 #v(6pt)
 #subsection([C3 When do you reach for a buffer?]) #h(6pt) #prompt[Use your Task I3 numbers. A gain of 1 sounds useless, so say what it actually buys you.]
 #area("c3", height: 54pt)
-
-#v(4pt)
-#subsection([C4 A one-line design rule for saturation]) #h(6pt) #prompt[Given a supply and a desired output swing, what is the largest input you may apply?]
-#area("c4", height: 46pt)
 
 #closing(
   graph_prompt: [Plot $U_"out"$ against $U_"in"$ for one amplifier, or $U_"out"$ against LED drive for the photodiode, and mark where it stops being a straight line.],

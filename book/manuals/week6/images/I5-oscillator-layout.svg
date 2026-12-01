@@ -109,7 +109,7 @@
    each style looks is these rules and nothing else, in this sheet and its
    twin for the other canvas. The JS writes only the box's geometry. The text
    rule must out-rank "#svg-layout text" above; the
-   editor's selected colour still wins, being more specific. The PNG worker
+   editor's selected color still wins, being more specific. The PNG worker
    (ohmify/image-converter, src/styles.py) keeps its own copy of these
    rules: change them there too. */
 #svg-layout rect.text-bg-light {

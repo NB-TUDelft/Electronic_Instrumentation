@@ -24,18 +24,18 @@
 
 #pagebreak()
 #section("IMPLEMENT AND INVESTIGATE")
-#topic([Task I1: Build and measure the non-inverting amplifier], "i1", height: 124pt)
-#topic([Task I2: Swap resistors and re-measure gain], "i2", height: 100pt)
-#topic([Task I3: Buffer a high-impedance source], "i3", height: 124pt)
-#topic([Task I4: Build and measure the inverting amplifier], "i4", height: 124pt)
-#topic([Task I5: Transimpedance amplifier with a photodiode], "i5", height: 134pt)
+#topic([Task I1: Build and measure the non-inverting amplifier], "i1", height: 100pt)
+#topic([Task I2: Swap resistors and re-measure gain], "i2", height: 76pt)
+#topic([Task I3: Buffer a high-impedance source], "i3", height: 100pt)
+#topic([Task I4: Build and measure the inverting amplifier], "i4", height: 100pt)
+#topic([Task I5: Prepare and test the transimpedance measurement script], "i5", height: 85pt)
+#topic([Task I6: Build the transimpedance amplifier and measure LEDs D4 and D2], "i6", height: 114pt)
 
 #pagebreak()
 #section("COMPARE AND CONCLUDE")
 #topic([Task C1: One table for three configurations], "c1", height: 115pt)
 #topic([Task C2: Predicted, simulated, measured gain], "c2", height: 110pt)
 #topic([Task C3: When do you reach for a buffer?], "c3", height: 95pt)
-#topic([Task C4: A one-line design rule for saturation], "c4", height: 95pt)
 
 #closing(
   reflect_height: 155pt,
