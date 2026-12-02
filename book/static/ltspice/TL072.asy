@@ -12,13 +12,10 @@ LINE Normal 4 -20 12 -20
 LINE Normal 8 -24 8 -16
 LINE Normal 4 20 12 20
 WINDOW 0 16 -32 Left 2
-SYMATTR SpiceModel level2
+SYMATTR SpiceModel TL072
 SYMATTR Prefix X
-SYMATTR Description TL072 JFET-input op amp. LTspice UniversalOpAmp2 with TL072 datasheet typical values (25 C): Avol 200k (106 dB), GBW 3 MHz, slew rate 13 V/us, short-circuit current 40 mA, output swing to 1.5 V from each supply rail. Offset, bias current and noise are not modelled. Needs UniversalOpAmp2.lib, which ships with LTspice.
-SYMATTR Value2 Avol=200k GBW=3Meg Slew=13Meg
-SYMATTR SpiceLine Ilimit=40m Rail=1.5 Vos=0
-SYMATTR SpiceLine2 En=0 Enk=0 In=0 Ink=0 Rin=1T
-SYMATTR ModelFile UniversalOpAmp2.lib
+SYMATTR Description TL072 JFET-input op amp with datasheet typical non-idealities (25 C): Avol 200k (106 dB), GBW 3 MHz, slew rate 13 V/us, output current limit 40 mA, output swing to 1.5 V from each supply rail, input offset voltage 3 mV, input bias current 65 pA per input. Noise not modelled. Needs TL072.lib next to this symbol (which in turn uses UniversalOpAmp2.lib, shipped with LTspice).
+SYMATTR ModelFile TL072.lib
 PIN -32 16 NONE 0
 PINATTR PinName In+
 PINATTR SpiceOrder 1
