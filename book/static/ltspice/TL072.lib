@@ -1,13 +1,20 @@
-* TL072 JFET-input op amp, behavioural model for NB2420.
-* Wraps LTspice UniversalOpAmp2 (level2) with TL072 datasheet typical
-* values at 25 degC, and adds the two DC non-idealities that the
-* universal model does not provide on its own in usable form here:
-* input offset voltage (Vos of level2) and input bias currents
-* (explicit current sources, level2 has no bias-current parameter).
+* Classic TL072 / TL072I JFET-input op amp (TI SLOS080, not the
+* newer TL07xH family), behavioural model for NB2420.
+* Wraps LTspice UniversalOpAmp2 (level2) with classic TL072
+* datasheet typical values at 25 degC, and adds the two DC
+* non-idealities that the universal model does not provide on its
+* own in usable form here: input offset voltage (Vos of level2)
+* and input bias currents (explicit current sources, level2 has
+* no bias-current parameter).
 *
 * Parameters: Avol 200k (106 dB), GBW 3 MHz, slew rate 13 V/us,
-* output current limit 40 mA, output swing to 1.5 V from each rail,
-* Vos 3 mV, Ibias 65 pA into each input, noise not modelled.
+* output swing to 1.5 V from each rail, Vos 3 mV,
+* Ibias 65 pA into each input, noise not modelled.
+* Ilimit=40m is only an approximate short-circuit protection
+* clamp in this behavioural model. The classic TL072I datasheet
+* table does not promise 40 mA of clean output current: into a
+* low-ohm load a real TL072 loses output swing well before that,
+* because of its internal output resistance.
 * Bias currents return to the midpoint of the two supplies, which
 * is ground in every circuit of this course (+/-12 V rails).
 *
