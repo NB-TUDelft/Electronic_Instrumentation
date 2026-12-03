@@ -13,6 +13,7 @@ always_read: true
 book/                              # Jupyter Book source; this is what gets published
   _config.yml                      # build configuration
   _toc.yml                         # publication order; every new manual must be listed
+  images/                          # top-level catalogue for all shared / cross-week images
   static/                          # global CSS, JS, icons, downloads
     global.css                     # custom admonition colors and other overrides
   manuals/
@@ -40,6 +41,7 @@ AGENTS.md                          # this file
 ## Folder responsibilities
 
 * **`book/`** is the only directory that ships. Anything outside `book/` is either author-facing reference (`helpers/`, `old/`) or build infrastructure.
+* **`book/images/`** is the top-level image catalogue for every image used outside a single week or section (see Image placement under Rules). Never duplicate shared images or link across folders into another week's or intro's `images/` directory.
 * **`book/manuals/intros/`** is for tooling and equipment intros that are reused across weeks (DMM, scope, ALPACA, breadboard, LTspice, ...). Reference these from week manuals via the "Preparation" admonition, do not re-explain the equipment in every week.
 * **`book/manuals/tpl/`** holds shared templates: Markdown blocks that manuals pull in with `{include}`, and the Typst files that log book entries import, `logbook_common.typ` among them. Templates are never listed in the TOC; see Shared templates under Authoring.
 * **`book/manuals/weekX/`** holds one folder per teaching week. Each week folder contains a `_summary.ipynb`, the numbered manuals (`X.1_*.ipynb`, `X.2_*.ipynb`), and an `images/` subfolder for assets that belong to that week only.
