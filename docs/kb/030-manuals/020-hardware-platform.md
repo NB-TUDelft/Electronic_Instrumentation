@@ -51,6 +51,43 @@ In addition to the loose resistors in the box, every ALPACA board includes two f
 * **Switchable Resistor** (two floating terminals at `J612`, jumper header `J614`, **one** per board): a tapped series resistor ladder giving `50`, `100`, `250`, `500`, `1k`, `2.5k`, `5k`, `10k`, `25k`, `50k`, `100k`, `500k` ($\Omega$) when a single jumper is placed on the corresponding row, and **`1M`** ($1\,\mathrm{M}\Omega$) with **no jumper** installed.
 * **Variable Resistor (`Rvar`)** (header `J607`, **one** per board): a $10\,\mathrm{k}\Omega$ potentiometer (`RV601`) across pins `A` and `C`, with wiper pin `B` wired through a series protection resistor (`R601`, $150\,\Omega$ on ALPACA MkII revA).
 
+**Confirmed hardware value (2026-12-03).** The maintainer confirms that the
+populated wiper protection resistor `R601` is $150\,\Omega$. The
+Sandbox sheet on PDF page 6 of
+[the bundled ALPACA diagrams](../../../book/static/ALPACA_v2_diagrams_A3.pdf)
+still labels it as $4.7\,\mathrm{k}\Omega$; that label is outdated for the
+student boards. The
+[Sandbox guide](../../../book/manuals/intros/alpaca2/sandbox_playground.ipynb)
+uses the confirmed $150\,\Omega$ value. With `C` unconnected, the nominal
+resistance between `A` and `B` is $150\,\Omega$ to
+$10.15\,\mathrm{k}\Omega$. Strapping `B` to an outer terminal changes the
+network and requires a separate range calculation.
+
+**Manual 5.2 bench choices (2026-12-03).** Use fixed
+$100\,\mathrm{k}\Omega$ feedback resistors in both photodiode converters.
+Task I1 focuses on building, measuring light responses, and checking sensor
+alignment and electrical contacts. Continue when both channels give stable
+responses of comparable size. Precise analogue balancing is not a required
+bench task: the maintainer's trial found lighting and connections more
+significant for this setup. Keep mismatch calculations and feedback
+adjustments in the homework simulation, where causes can be controlled.
+Later measurements assess ambient-light drift with one software baseline.
+Task I2 states all four $10\,\mathrm{k}\Omega$ subtractor resistor values
+locally. Use the stocked $220\,\mathrm{nF}$ film capacitors for supply
+decoupling. A $91\,\mathrm{k}\Omega$ resistor and a
+$20\,\mathrm{k}\Omega$ trimmer are no longer required.
+
+In Task I2, choose and measure the subtractor reference from `Uvar1` at the
+bottom of $R_4$. A reference near $1.5\,\mathrm{V}$ gives margin for the test
+signals of $\pm 1\,\mathrm{V}$ around the reference. Set ADC0 `J301` to
+`AGND` throughout the practicum. Enter the measured reference in the
+test script to predict each DAC test output. For the final detector,
+replace the DAC inputs with the sensor channels and keep the same reference.
+Verify that the shifted output remains between $0.1$ and
+$2.9\,\mathrm{V}$ before connecting ADC0. The final code uses the nominal
+$3.0\,\mathrm{V}$ ADC scale and a measured software baseline. The DMM and
+ADC0 read the same subtractor output.
+
 ### Authoring implications
 
 * **Resistors**: values present on the ALPACA switchable resistor (such as `50`, `250`, `500`, `2.5k`, `5k`, `25k`, `50k`, `500k`, and **`1M`**) are available to students without ordering extra parts, so manuals may use them. Keep in mind that there is only **one** switchable resistor per board (so a circuit cannot use two separate $1\,\mathrm{M}\Omega$ resistors at the same time from the switchable block), and placing multiple jumpers selects only the smallest (topmost) tap rather than paralleling values. Loose box resistors do not give full E12 coverage: values such as `270`, `560`, `2.2k`, `4.7k`, `15k`, `33k`, `68k`, and `470k` are neither in the box nor on the switchable resistor (though resistances up to $10\,\mathrm{k}\Omega$ can be dialed in with `Rvar` if needed). Stay within the $0.25\,\mathrm{W}$ power rating of the box resistors (at $12\,\mathrm{V}$ DC, any resistor below $576\,\Omega$ exceeds $0.25\,\mathrm{W}$), or specify series/parallel combinations explicitly.

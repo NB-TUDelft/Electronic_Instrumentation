@@ -32,7 +32,7 @@
 #let gain(id, label) = (
   label, lf(id + "_pred"), lf(id + "_sim"), lf(id + "_meas"),
 )
-#let balance(id, label) = (
+#let sensor_response(id, label) = (
   label, lf(id + "_before_ul"), lf(id + "_before_ur"),
   lf(id + "_after_ul"), lf(id + "_after_ur"),
 )
@@ -72,7 +72,7 @@
 ]
 
 #unit[
-  #subsection([Mismatch and trimming], note: [Tasks A1 and S3; `V(pos)` = 0, `sR` = 1, $R_(f,R) = 100$ k#sym.Omega; voltages in V])
+  #subsection([Mismatch and offset], note: [Tasks A1 and S3; `V(pos)` = 0, `sR` = 1, $R_(f,R) = 100$ k#sym.Omega; voltages in V])
   #table(
     columns: (2.2fr, 1fr, 1fr, 1fr, 1fr, 1fr, 1fr), align: horizon,
     table.header(
@@ -85,16 +85,17 @@
     ..s3_row("s3_matched", [Matched ($R_(f,L) = 100$ k#sym.Omega)]),
     ..s3_row("s3_rf_mismatch", [Feedback only ($R_(f,L) = 105$ k#sym.Omega)]),
     ..s3_row("s3_sensor_mismatch", [Sensor only (`sL` = 1.05)]),
-    ..s3_row("s3_trimmed", [Sensor trimmed (`sL` = 1.05)]),
+    ..s3_row("s3_trimmed", [Feedback adjusted (`sL` = 1.05)]),
   )
-  #field_row([Calculated $P$ for $R_(f,L) = 91$ k#sym.Omega + $P$ (k#sym.Omega):], lf("s3_trim_p"))
+  #field_row([Calculated $R_(f,L)$ for equal simulated responses (k#sym.Omega):], lf("s3_trim_p"))
 ]
 
 #unit[
-  #section("BALANCE AND COMMON-MODE REJECTION", note: "Tasks A1, A2, A3, S1, S3, I1, I2 and C1")
+  #section("SENSOR RESPONSES AND COMMON-MODE REJECTION", note: "Tasks A1, A2, A3, S1, S3, I1, I2 and C1")
   #prompt[Record raw readings before calculating gains. Voltages are in V.]
 
-  #subsection([Subtractor input test and gains], note: [Tasks A2, A3, S1, I2 and C1; reference at ground])
+  #subsection([Subtractor input test and gains], note: [Tasks A2, A3, S1, I2 and C1])
+  #field_row([Reference from `Uvar1` measured at $R_4$ (V):], lf("i2_reference"))
   #table(
     columns: (1.6fr, 1fr, 1fr, 1fr), align: horizon,
     table.header([*Nominal input pair*], [*$U_L$ measured*], [*$U_R$ measured*], [*$U_"out"$ measured*]),
@@ -114,19 +115,20 @@
 ]
 
 #unit[
-  #subsection([Equal illumination], note: [Tasks A1, S3, I1 and C1])
+  #subsection([Sensor responses with fixed 100 k#sym.Omega feedback], note: [Tasks I1 and C1])
   #table(
     columns: (1.25fr, 1fr, 1fr, 1fr, 1fr), align: horizon,
-    table.header([*Light level*], [*$U_L$ before*], [*$U_R$ before*], [*$U_L$ after*], [*$U_R$ after*]),
-    ..balance("i1_low", [Lower]),
-    ..balance("i1_high", [Higher]),
+    table.header([*Light level*], [*$U_L$ (V)*], [*$U_R$ (V)*], [*$U_d$ (V)*], [*Observations*]),
+    ..sensor_response("i1_covered", [Covered]),
+    ..sensor_response("i1_low", [Lower]),
+    ..sensor_response("i1_high", [Higher]),
   )
   #grid(
     columns: (auto, 1fr, auto, 1fr), column-gutter: 6pt, align: horizon,
-    [Left feedback before / after (k#sym.Omega):], lf("i1_rf_left"),
+    [Left feedback (k#sym.Omega):], lf("i1_rf_left"),
     [Right feedback (k#sym.Omega):], lf("i1_rf_right"),
   )
-  #field_row([Imbalance follows sensor or channel after swap?], lf("i1_swap"))
+  #field_row([Effect of sensor angle / connection checks (swap if needed):], lf("i1_swap"))
 ]
 
 #unit[
@@ -146,7 +148,7 @@
   )
   #grid(
     columns: (auto, 1fr), column-gutter: 5pt, align: horizon,
-    check("i3_adc_check"), [ADC2 connected only after checking the output range and common ground.],
+    check("i3_adc_check"), [ADC0 connected after checking the output range, common ground and `J301` at `AGND`.],
   )
 ]
 
@@ -171,7 +173,7 @@
 ]
 
 #unit[
-  #subsection([Shared-light check after trimming], note: [Tasks I3, I4 and C2; no directional torch, same baseline])
+  #subsection([Shared-light check with fixed feedback], note: [Tasks I3, I4 and C2; no directional torch, same baseline])
   #table(
     columns: (1.2fr, 1fr, 1.1fr, 1.5fr), align: horizon,
     table.header([*Shared illumination*], [*$U_"out"$ (V)*], [*Corrected reading*], [*Displayed level*]),
