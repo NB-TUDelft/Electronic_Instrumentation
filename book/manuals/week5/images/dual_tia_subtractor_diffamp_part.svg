@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 644.85 310.22">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        font-size: 20px;
+      }
+
+      .st0, .st1, .st2, .st3 {
+        font-family: ArialMT, Arial;
+        isolation: isolate;
+      }
+
+      .st1 {
+        font-size: 18px;
+      }
+
+      .st2 {
+        font-size: 16px;
+      }
+
+      .st4, .st5 {
+        fill: none;
+      }
+
+      .st3 {
+        font-size: 17px;
+      }
+
+      .st5 {
+        stroke: #000;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+    </style>
+  </defs>
+  <path class="st4" d=""/>
+  <path class="st4" d=""/>
+  <path class="st5" d="M23.11,29.3h50"/>
+  <text class="st3" transform="translate(98.11 17.3)"><tspan x="0" y="0">U_L</tspan></text>
+  <path class="st4" d=""/>
+  <path class="st4" d=""/>
+  <path class="st5" d="M23.11,279.3h50"/>
+  <text class="st3" transform="translate(98.11 267.3)"><tspan x="0" y="0">U_R</tspan></text>
+  <path class="st5" d="M73.11,29.3h110v80h28"/>
+  <rect class="st5" x="225.11" y="99.3" width="64" height="20"/>
+  <path class="st5" d="M211.11,109.3h14M289.11,109.3h14"/>
+  <text class="st2" transform="translate(242.44 91.3)"><tspan x="0" y="0">R_1</tspan></text>
+  <path class="st5" d="M303.11,109.3h30"/>
+  <path class="st5" d="M73.11,279.3h110v-130h28"/>
+  <rect class="st5" x="225.11" y="139.3" width="64" height="20"/>
+  <path class="st5" d="M211.11,149.3h14M289.11,149.3h14"/>
+  <text class="st2" transform="translate(242.44 181.3)"><tspan x="0" y="0">R_2</tspan></text>
+  <path class="st5" d="M303.11,149.3h30"/>
+  <path class="st5" d="M333.11,89.3v80l70-40L333.11,89.3Z"/>
+  <text class="st0" transform="translate(343.78 116.3)"><tspan x="0" y="0">-</tspan></text>
+  <text class="st1" transform="translate(341.86 151.3)"><tspan x="0" y="0">+</tspan></text>
+  <path class="st5" d="M403.11,129.3h120"/>
+  <circle cx="463.11" cy="129.3" r="4"/>
+  <text class="st3" transform="translate(535.11 122.3)"><tspan x="0" y="0">U_out to ADC</tspan></text>
+  <circle cx="313.11" cy="109.3" r="4"/>
+  <path class="st5" d="M313.11,109.3v-60h60"/>
+  <rect class="st5" x="387.11" y="39.3" width="64" height="20"/>
+  <path class="st5" d="M373.11,49.3h14M451.11,49.3h14"/>
+  <text class="st2" transform="translate(404.44 31.3)"><tspan x="0" y="0">R_3</tspan></text>
+  <path class="st5" d="M465.11,49.3h-2v80"/>
+  <circle cx="313.11" cy="149.3" r="4"/>
+  <rect class="st5" x="303.11" y="163.3" width="20" height="64"/>
+  <path class="st5" d="M313.11,149.3v14M313.11,227.3v14"/>
+  <text class="st2" transform="translate(333.11 201.3)"><tspan x="0" y="0">R_4</tspan></text>
+  <path class="st5" d="M313.11,241.3v18"/>
+  <circle class="st5" cx="313.11" cy="267.3" r="5"/>
+  <text class="st3" transform="translate(327.11 273.3)"><tspan x="0" y="0">U_ref</tspan></text>
+</svg>
