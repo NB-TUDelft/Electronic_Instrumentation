@@ -74,5 +74,6 @@ ends with that number, so resolve such a reference from the summaries.
 - [Repository layout](060-reference/010-repository-layout.md) (*always read*): The book, manuals, and helpers tree; folder responsibilities; and the high-value items inside helpers/ to reuse before drawing or writing anything new, including the textbook source and the Belay voltammetry rig. AGENTS.md section 3 before the split.
 - [Build and preview](060-reference/020-build-and-preview.md): Build and serve with run_book_server.sh or jupyter-book build book/; a clean build must succeed, and a warning is acceptable only beside a TODO flag. AGENTS.md section 8 before the split.
 - [Cross-cutting reference material](060-reference/030-cross-cutting-reference-material.md): The table of contents, build config, global CSS, book landing page, and admonition gallery, and what to update when a manual or admonition is added. AGENTS.md section 9 before the split.
+- [Shipping a sphinx-typst-render release](060-reference/040-shipping-a-sphinx-typst-render-release.md): How a new sphinx-typst-render release reaches the published book: the exact pin in requirements.txt, pyproject.toml and uv.lock, the pull request to main that rebuilds the site, and the timing until open pages and editors update.
 
 <!-- kb-index:end -->
