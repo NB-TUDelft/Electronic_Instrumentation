@@ -1,5 +1,5 @@
 version = 1
-revision = 5
+revision = 3
 requires-python = ">=3.13"
 
 [[package]]
@@ -474,7 +474,7 @@ requires-dist = [
     { name = "sphinx-iframes", specifier = ">=1.2.0" },
     { name = "sphinx-image-inverter", specifier = ">=1.1.11" },
     { name = "sphinx-thebe", git = "https://github.com/TeachBooks/Sphinx-Thebe" },
-    { name = "sphinx-typst-render", specifier = ">=1.1.4" },
+    { name = "sphinx-typst-render", specifier = "==1.1.5" },
     { name = "teachbooks", specifier = ">=0.2.4" },
     { name = "teachbooks-sphinx-tippy", specifier = ">=1.0.15" },
 ]
@@ -2136,16 +2136,16 @@ wheels = [
 
 [[package]]
 name = "sphinx-typst-render"
-version = "1.1.4"
+version = "1.1.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "sphinx" },
     { name = "typst" },
     { name = "typst-fillable" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/79/9f/577f2a1c5596fb9bfbc486a04bafe7ce44fdd2fe01cb42b8c972a442d1b2/sphinx_typst_render-1.1.4.tar.gz", hash = "sha256:e572d1670d26550d92fdbf7aaa87c4025aff5100b44bad067f8de8fcb26a9845", size = 3566728, upload-time = "2026-12-03T17:10:21.684Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ae/3c/e81eca1aed67f25e2bdee2bbf17cd941d6af4dca06283f72df95c31c2035/sphinx_typst_render-1.1.5.tar.gz", hash = "sha256:b160e8a906502e0f45dd07237d4da856527d6c7a07871ba4951b8397f532d0b1", size = 4205366, upload-time = "2026-12-04T15:48:03.702Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/94/1d/6ae3111e8890bbe0259af2be02ddfc8acbba62ae4a7ce3d8e67b3d0f838d/sphinx_typst_render-1.1.4-py3-none-any.whl", hash = "sha256:08ae168032a3c591ff2b85c5e2bbed0b659628b08e42cec612b3a2fb73966027", size = 3612288, upload-time = "2026-12-03T17:10:19.513Z" },
+    { url = "https://files.pythonhosted.org/packages/77/79/d5aa0ab4208d96c00cb049863a5ced53b6536c4d9b7c2a9ed66cefeb41b2/sphinx_typst_render-1.1.5-py3-none-any.whl", hash = "sha256:a845be686890ca2feee811c2378f261efbaf8485656d7bf4a89f6305cc5b3f37", size = 4238185, upload-time = "2026-12-04T15:48:01.892Z" },
 ]
 
 [[package]]
