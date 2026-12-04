@@ -1,0 +1,45 @@
+#!/bin/sh
+set -eu
+
+# Regenerate requirements.txt from pyproject.toml / uv.lock whenever either is
+# staged for commit, so CI (TeachBooks deploy workflow) stays in sync with uv.
+# If uv is not installed, exit quietly without blocking the commit.
+#
+# Enable once per clone:
+#   git config core.hooksPath .githooks
+
+if ! command -v uv >/dev/null 2>&1; then
+    exit 0
+fi
+
+repo_root="$(git rev-parse --show-toplevel)"
+cd "$repo_root"
+
+staged="$(git diff --cached --name-only -- pyproject.toml uv.lock)"
+if [ -z "$staged" ]; then
+    exit 0
+fi
+
+unstaged="$(git diff --name-only -- pyproject.toml uv.lock)"
+if [ -n "$unstaged" ]; then
+    echo "pre-commit: unstaged changes in $unstaged; stage or stash them before committing so requirements.txt matches what is committed." >&2
+    exit 1
+fi
+
+tmp_req="$(mktemp "${TMPDIR:-/tmp}/requirements.XXXXXX")"
+trap 'rm -f "$tmp_req"' EXIT HUP INT TERM
+
+uv export \
+    --format requirements.txt \
+    --no-dev \
+    --no-hashes \
+    --no-emit-project \
+    --no-annotate \
+    --output-file "$tmp_req"
+
+cat "$tmp_req" > requirements.txt
+
+git add requirements.txt
+if ! git diff --quiet -- uv.lock; then
+    git add uv.lock
+fi

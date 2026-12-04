@@ -10,6 +10,7 @@ sphinx-dropdown-toggle
 sphinx-accessibility
 jupyter-book-duplicate-toc-entry
 sphinx-typst-render>=1.1.4
+sphinx-live-refresh>=0.1.0
 
 # Now list the packages you want to download directly from GitHub
 git+https://github.com/TeachBooks/Sphinx-Thebe

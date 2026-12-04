@@ -35,3 +35,11 @@ To end the temporary override and restore the locked environment:
 ```bash
 uv sync --locked
 ```
+
+## Keeping `requirements.txt` in sync with `pyproject.toml`
+
+The TeachBooks deploy workflow installs from `requirements.txt`. A versioned pre-commit hook at `.githooks/pre-commit` regenerates and stages `requirements.txt` (and `uv.lock` if updated) via `uv export` whenever `pyproject.toml` or `uv.lock` is staged for commit, and does nothing if `uv` is not installed. Enable it once per clone:
+
+```bash
+git config core.hooksPath .githooks
+```
