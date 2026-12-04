@@ -43,3 +43,4 @@ git add requirements.txt
 if ! git diff --quiet -- uv.lock; then
     git add uv.lock
 fi
+echo "pre-commit: updated requirements.txt via uv export"
