@@ -1,8 +1,8 @@
 ---
 summary: >-
-  Voice and tone, math and units, figures, the admonitions used in this
-  book, and the vibrant magenta inline TODO flag. AGENTS.md section 6 before
-  the split.
+  Voice and tone, log book terminology, math and units, figures, the
+  admonitions used in this book, and the vibrant magenta inline TODO flag.
+  AGENTS.md section 6 before the split.
 always_read: true
 ---
 
@@ -13,6 +13,12 @@ always_read: true
 * Second-person, present tense, instructional. "You wire pin 4 to the negative rail" rather than "the student wires pin 4".
 * Short sentences, one idea per sentence. Stacked clauses make it harder both to read and to avoid the forbidden dashes (see section 11).
 * Each cell either teaches one idea, asks one question, or scaffolds one measurement. Do not pile.
+
+## Log book terminology
+
+* Call the record students keep and hand in the **log book**, and one manual's part of it a **log book entry**: "Record this in your log book entry." Write it as two words in prose. One word, `logbook`, appears only in file names and code.
+* Do not use notepad, onepager, onepager report, or Scientific Graphical Organizer (SGO) for it, in any spelling. Those names are retired.
+* Keep **notebook** for a Jupyter notebook and its connection to the Pico. It never means the log book.
 
 ## Math
 

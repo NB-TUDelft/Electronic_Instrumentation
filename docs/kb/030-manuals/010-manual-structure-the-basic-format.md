@@ -19,7 +19,7 @@ Every weekly manual follows the same five-phase pattern. Use this for every new 
 | **Implement and Investigate** (use full name not one with "&" nor I&I nor InI) | pairs, IC (in-class) | typically 90 to 130 min total | `I1`, `I2`, ... |
 | **Compare and Conclude** (use full name not one with "&" nor C&C nor CnC) | groups of four, IC | typically 20 to 30 min | `C1`, `C2`, ... |
 
-The full Background through Simulate part is **homework**, capped at about **2 hours** per manual. The Implement, Investigate, Compare, Conclude part is in-class and budgeted for about **2.5 hours** of active work inside a **3 hour** practicum block (the extra 30 min is buffer for assembly trouble and writing up the onepager).
+The full Background through Simulate part is **homework**, capped at about **2 hours** per manual. The Implement, Investigate, Compare, Conclude part is in-class and budgeted for about **2.5 hours** of active work inside a **3 hour** practicum block (the extra 30 min is buffer for assembly trouble and writing up the log book entry).
 
 A teaching week typically has **two manuals** (`X.1` and `X.2`), one per practicum block.
 

@@ -7,17 +7,14 @@
 )
 
 #section("ANTICIPATE")
-#topic([Task A1: Two converters by the numbers], "a1", height: 92pt)
-#topic([Task A2: Derive the differential amplifier gain], "a2", height: 92pt)
-#topic([Task A3: Resistor mismatch sets the CMRR], "a3", height: 92pt)
-#topic([Task A4: Fit the difference into the ADC window], "a4", height: 92pt)
-#topic([Task A5: Five position levels from one voltage], "a5", height: 92pt)
+#topic([Task A1: Find out why you need a difference and common part], "a1", height: 110pt)
+#topic([Task A2: Derive the differential amplifier gain], "a2", height: 110pt)
+#topic([Task A3: Choosing right experimental settings], "a3", height: 110pt)
 
 #pagebreak()
 #section("SIMULATE")
-#topic([Task S1: Simulate the differential amplifier on its own], "s1", height: 140pt)
-#topic([Task S2: Control the simulated photocurrents with light], "s2", height: 140pt)
-#topic([Task S3: Separate mismatch from offset], "s3", height: 140pt)
+#topic([Task S1: Control the simulated photocurrents with light], "s1", height: 140pt)
+#topic([Task S2: Separate mismatch from offset], "s2", height: 140pt)
 
 #section("FIGURES AND SKETCHES")
 #figure_pair([Figure 1], "figure_1", [Figure 2], "figure_2", height: 170pt)
