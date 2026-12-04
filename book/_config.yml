@@ -122,6 +122,8 @@ sphinx:
 
   local_extensions:
     no_content_admonition: .
+    # Reloads open pages quietly after a new build is published (book/live_refresh.py).
+    live_refresh: .
 
   recursive_update: false
 
