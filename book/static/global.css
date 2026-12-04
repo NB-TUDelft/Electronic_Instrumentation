@@ -50,6 +50,68 @@ html[data-theme="dark"] .admonition {
   --pst-color-shadow: oklch(1 0 0 / 0.2);
 }
 
+/* Keep admonition titles compact and keep icons vertically centered when titles wrap. */
+.admonition > .admonition-title,
+div.admonition > .admonition-title {
+  line-height: 1.35;
+  padding-top: 0.45rem;
+  padding-bottom: 0.45rem;
+}
+
+.admonition > .admonition-title::after,
+div.admonition > .admonition-title::after {
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+/* Prevent togglebutton.css descendant rules from bleeding into nested non-toggle admonitions. */
+.admonition.toggle .admonition:not(.toggle) > .admonition-title {
+  padding-right: 0.6rem;
+  cursor: auto;
+}
+
+/* Reserve only the width actually needed by toggle controls instead of togglebutton.css's 25%. */
+.admonition.toggle > .admonition-title {
+  padding-right: var(--ei-toggle-full-pad-right, 8.5rem);
+  cursor: pointer;
+}
+
+.admonition.toggle > .admonition-title[data-toggle-hint-hidden="true"] {
+  padding-right: var(--ei-toggle-compact-pad-right, 2.5rem);
+}
+
+.admonition.toggle > .admonition-title > button.toggle-button {
+  top: 50%;
+  right: 0.5rem;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  white-space: nowrap;
+  line-height: 1;
+}
+
+.admonition.toggle > .admonition-title > button.toggle-button::before {
+  content: attr(data-toggle-hint);
+  font-size: 0.8em;
+  font-weight: 400;
+  align-self: center;
+}
+
+.admonition.toggle > .admonition-title[data-toggle-hint-hidden="true"] > button.toggle-button::before {
+  content: none;
+  display: none;
+}
+
+.admonition.toggle > .admonition-title > button.toggle-button > .tb-icon {
+  display: block;
+  flex-shrink: 0;
+}
+
 .admonition.answer,
 .admonition-answer,
 .admonition_answer {
@@ -69,7 +131,6 @@ html[data-theme="dark"] .admonition {
 .admonition_answer > .admonition-title::after {
   content: "\E5A0";
   font-weight: 900;
-  display: inline-block;
   color: var(--pst-color-answer);
 }
 
@@ -95,7 +156,6 @@ html[data-theme="dark"] .admonition {
 .admonition-estimated_time > .admonition-title::after {
   content: "\F252";
   font-weight: 900;
-  display: inline-block;
   color: var(--pst-color-estimated-time);
 }
 
@@ -121,7 +181,6 @@ html[data-theme="dark"] .admonition {
 .admonition-deep_dive > .admonition-title::after {
   content: "\F518";
   font-weight: 900;
-  display: inline-block;
   color: var(--pst-color-deep-dive);
 }
 
@@ -144,7 +203,6 @@ html[data-theme="dark"] .admonition {
 .admonition_interactive > .admonition-title::after {
   content: "\F135";
   font-weight: 900;
-  display: inline-block;
   color: var(--pst-color-danger);
 }
 

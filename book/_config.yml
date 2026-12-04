@@ -197,6 +197,7 @@ sphinx:
     - https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js 
     - https://cdn.plot.ly/plotly-2.32.0.min.js
     - warning.js 
+    - admonition_layout.js
     html_css_files:
     - global.css
     html_static_path:
