@@ -35,7 +35,7 @@ uv export \
     --no-hashes \
     --no-emit-project \
     --no-annotate \
-    --output-file "$tmp_req"
+    > "$tmp_req"
 
 cat "$tmp_req" > requirements.txt
 
