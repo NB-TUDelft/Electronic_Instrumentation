@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 300" role="img" aria-labelledby="title desc">
+<title id="title">Closed loop relaxation oscillator</title>
+<desc id="desc">The integrator output Utri drives the Schmitt trigger through Ra. The comparator output Uq returns through Rc to the integrator input, replacing the disconnected generator. Temporary Rt is removed; the power supplies remain connected.</desc>
+<rect width="1060" height="300" fill="#fff"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#000"/></marker></defs>
+<g fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round">
+<rect x="250" y="95" width="190" height="90" rx="8"/>
+<rect x="650" y="95" width="210" height="90" rx="8"/>
+<path d="M440,140 H648" marker-end="url(#arrow)"/>
+<path d="M860,140 H1025" marker-end="url(#arrow)"/>
+<path d="M950,140 V240 H135 V140 H248" marker-end="url(#arrow)"/>
+<path d="M480,55 L510,25 L540,55 L570,25 L600,55"/>
+<path d="M885,55 H905 V25 H940 V55 H975 V25 H1010 V55"/>
+</g>
+<circle cx="950" cy="140" r="4" fill="#000"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#000" text-anchor="middle">
+<text x="345" y="130">Integrator</text>
+<text x="345" y="160">OA1</text>
+<text x="545" y="125">Utri, via Ra</text>
+<text x="755" y="130">Schmitt trigger</text>
+<text x="755" y="160">OA2</text>
+<text x="945" y="125">Uq</text>
+<text x="545" y="225">Uq returns through Rc</text>
+<text x="545" y="280" font-size="17">Generator disconnected; temporary Rt removed</text>
+</g>
+</svg>
