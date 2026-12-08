@@ -476,7 +476,7 @@ requires-dist = [
     { name = "sphinx-image-inverter", specifier = ">=1.1.11" },
     { name = "sphinx-live-refresh", specifier = ">=0.1.0" },
     { name = "sphinx-thebe", git = "https://github.com/TeachBooks/Sphinx-Thebe" },
-    { name = "sphinx-typst-render", specifier = "==1.2.2" },
+    { name = "sphinx-typst-render", specifier = ">=1.2.3" },
     { name = "teachbooks", specifier = ">=0.2.4" },
     { name = "teachbooks-sphinx-tippy", specifier = ">=1.0.15" },
 ]
@@ -1191,11 +1191,11 @@ wheels = [
 
 [[package]]
 name = "narwhals"
-version = "2.30.0"
+version = "2.31.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/21/bd/32c2662552830d075410d310abde00955c1ade094f51e01ad250e15bc42f/narwhals-2.30.0.tar.gz", hash = "sha256:ccd50c05e38f94ced64b2b0835c606d91f28d08b186dbec35e0a43a11a091dd5", size = 796850, upload-time = "2026-11-30T14:49:55.254Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bd/9c/99e9985bc677f8ec846638c3ba2bc359ffa26f73bf5e598168b5dcfcd39d/narwhals-2.31.0.tar.gz", hash = "sha256:f41ade477d3e252841b2dc89b6085933f598560859fc32413f8b0dab636a8aec", size = 798666, upload-time = "2026-12-08T16:39:52.325Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/44/ba/8a0631253bf37ddfa3b5723bc1d8f955e77b31ed62ed92698137cc0325ac/narwhals-2.30.0-py3-none-any.whl", hash = "sha256:b46b33de7b34d75af41bfcb1e1c4cebf9f0426e2c5d1a72a88e57adae9ffefba", size = 510243, upload-time = "2026-11-30T14:49:53.301Z" },
+    { url = "https://files.pythonhosted.org/packages/c5/2f/297c88698964b0d8453bd95848228729418334c2754fdeecb0f1de3a4e44/narwhals-2.31.0-py3-none-any.whl", hash = "sha256:0c24d825592f8dee23e9fc869d7a129456481f6e7708def3091d04f68efafde6", size = 510583, upload-time = "2026-12-08T16:39:50.454Z" },
 ]
 
 [[package]]
@@ -1649,11 +1649,11 @@ wheels = [
 
 [[package]]
 name = "pypdf"
-version = "7.2.0"
+version = "7.3.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/89/7b/5dff016bef001c3556c5fdd7645ec80251b78bb496b049d2ab9ec497b087/pypdf-7.2.0.tar.gz", hash = "sha256:b2c637b6f0be3def1f762fd8be20118736bafdffc75badab80db003d7a9ed110", size = 7253070, upload-time = "2026-11-26T15:38:53.825Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e5/d0/f3a47dbd3f5b0cb678f4b58f0ee38e44eb168b0a9f0e1b462fa946be5a43/pypdf-7.3.1.tar.gz", hash = "sha256:b4ff1c72c540a8491e7bab197e34eb4f21db5d92e4c962a66b1cf4abf336e234", size = 7289174, upload-time = "2026-12-08T10:34:01.965Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9d/b5/36b52010264f40f35fcd469f62586c0d88753c16682f2e156c42347f884b/pypdf-7.2.0-py3-none-any.whl", hash = "sha256:5edb9b033dd55cecead9303370e6854c1a3b979669bde1c46024cde0228405b1", size = 428449, upload-time = "2026-11-26T15:38:52.262Z" },
+    { url = "https://files.pythonhosted.org/packages/0c/27/855f823c6d03844599493065fe6128070150f623bd009eb1cb6c5aa9f7b3/pypdf-7.3.1-py3-none-any.whl", hash = "sha256:2068a8b29c28e498eb1c1fe531c53ef8f9be323252cb42fb9b3d1d3190ea91c3", size = 437077, upload-time = "2026-12-08T10:34:00.251Z" },
 ]
 
 [[package]]
@@ -2150,16 +2150,16 @@ wheels = [
 
 [[package]]
 name = "sphinx-typst-render"
-version = "1.2.2"
+version = "1.2.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "sphinx" },
     { name = "typst" },
     { name = "typst-fillable" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a9/cc/35fbc4942516d73405ced84ba874d65cc91c2fe981e2241c556cdd337388/sphinx_typst_render-1.2.2.tar.gz", hash = "sha256:900c4b4298d3635eb3fdb7029a18b9f9257dfb5a0674c8f534dad8a5332f1899", size = 4237390, upload-time = "2026-12-08T15:18:48.585Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e2/0f/00738417a24d2ecdc3b496263fcfc2ef48f56e16623a68d0b26d7a369473/sphinx_typst_render-1.2.3.tar.gz", hash = "sha256:bec9e7f2eaea6be33b3f9ba68a39a3c893047e634b5e64bc784a90899c133bc3", size = 4239589, upload-time = "2026-12-08T20:24:43.013Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/03/e0/93f80c7aab30763b26a657e2f1b5abb5e205ba0797d21dafc18343bba467/sphinx_typst_render-1.2.2-py3-none-any.whl", hash = "sha256:0419a249144eb20189c2a8d8433fbfda8afda46b4869e4530b6d260f4204576b", size = 4249359, upload-time = "2026-12-08T15:18:46.952Z" },
+    { url = "https://files.pythonhosted.org/packages/b1/29/4915d0e510c2c8233352000e61a6bd7b39b19860114d1904aab2cdfeab19/sphinx_typst_render-1.2.3-py3-none-any.whl", hash = "sha256:170d636a395a22c018434cabd803ca77408b9dcc3760066bc78cf3d6af4d01a4", size = 4250554, upload-time = "2026-12-08T20:24:41.18Z" },
 ]
 
 [[package]]
