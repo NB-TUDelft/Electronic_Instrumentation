@@ -1,0 +1,78 @@
+<svg viewBox="0 0 1000 1196.198" xmlns="http://www.w3.org/2000/svg">
+  <path fill="#fff" d="M0 0h1000v1196.198H0z" />
+  <defs>
+    <clipPath id="a">
+      <path d="M139.022 99.605l10.763 11.839-11.839 10.763-10.763-11.839z" />
+    </clipPath>
+    <clipPath id="b">
+      <path d="M155.022 99.605l10.763 11.839-11.839 10.763-10.763-11.839z" />
+    </clipPath>
+    <clipPath id="c">
+      <path d="M139.022 349.605l10.763 11.839-11.839 10.763-10.763-11.839z" />
+    </clipPath>
+    <clipPath id="d">
+      <path d="M155.022 349.605l10.763 11.839-11.839 10.763-10.763-11.839z" />
+    </clipPath>
+  </defs>
+  <g transform="matrix(2.36344 0 0 2.36344 -173.016 44.157)">`
+    <path fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+      d="M250 70v80l70-40z" /><text x="264" y="97" font-family="sans-serif" font-size="20" text-anchor="middle">
+      <tspan x="264" y="97">-</tspan>
+    </text><text x="264" y="132" font-family="sans-serif" font-size="18" text-anchor="middle">
+      <tspan x="264" y="132">+</tspan>
+    </text>
+    <path fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+      d="M170 90h80M250 130h-30v40M220 170v14M204 184h32m-26 7h20m-14 7h8M170 90v26M154 116h32M154 136h32l-16-20zM170 136v22M170 158v14M154 172h32m-26 7h20m-14 7h8M124 92l20 22" />
+    <g clip-path="url(#a)">
+      <path d="M139.022 99.605L144 114l-13.857-6.323z" />
+    </g>
+    <path fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M140 92l20 22" />
+    <g clip-path="url(#b)">
+      <path d="M155.022 99.605L160 114l-13.857-6.323z" />
+    </g><text x="144" y="132" font-family="sans-serif" font-size="16" text-anchor="end">
+      <tspan x="144" y="132">D_L</tspan>
+    </text>
+    <circle cx="170" cy="90" r="4" />
+    <path fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+      d="M170 90V50h45M229 40h64v20h-64zM215 50h14m64 0h14" /><text x="261" y="32" font-family="sans-serif"
+      font-size="16" text-anchor="middle">
+      <tspan x="261" y="32">R_f</tspan>
+    </text>
+    <path fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+      d="M307 50h63v60M320 110h50" />
+    <circle cx="370" cy="110" r="4" /><text x="395" y="98" font-family="sans-serif" font-size="17">
+      <tspan x="395" y="98">U_L</tspan>
+    </text>
+    <path fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+      d="M250 320v80l70-40z" /><text x="264" y="347" font-family="sans-serif" font-size="20" text-anchor="middle">
+      <tspan x="264" y="347">-</tspan>
+    </text><text x="264" y="382" font-family="sans-serif" font-size="18" text-anchor="middle">
+      <tspan x="264" y="382">+</tspan>
+    </text>
+    <path fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+      d="M170 340h80M250 380h-30v40M220 420v14M204 434h32m-26 7h20m-14 7h8M170 340v26M154 366h32M154 386h32l-16-20zM170 386v22M170 408v14M154 422h32m-26 7h20m-14 7h8M124 342l20 22" />
+    <g clip-path="url(#c)">
+      <path d="M139.022 349.605L144 364l-13.857-6.323z" />
+    </g>
+    <path fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+      d="M140 342l20 22" />
+    <g clip-path="url(#d)">
+      <path d="M155.022 349.605L160 364l-13.857-6.323z" />
+    </g><text x="144" y="382" font-family="sans-serif" font-size="16" text-anchor="end">
+      <tspan x="144" y="382">D_R</tspan>
+    </text>
+    <circle cx="170" cy="340" r="4" />
+    <path fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+      d="M170 340v-40h45M229 290h64v20h-64zM215 300h14m64 0h14" /><text x="261" y="282" font-family="sans-serif"
+      font-size="16" text-anchor="middle">
+      <tspan x="261" y="282">R_f</tspan>
+    </text>
+    <path fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+      d="M307 300h63v60M320 360h50" />
+    <circle cx="370" cy="360" r="4" /><text x="395" y="348" font-family="sans-serif" font-size="17">
+      <tspan x="395" y="348">U_R</tspan>
+    </text>
+    <path d="M370 359a1 1 0 00-1 1 1 1 0 001 1h82.707v-2zM370 109a1 1 0 00-1 1 1 1 0 001 1h82.707v-2z"
+      overflow="visible" />
+  </g>
+</svg>

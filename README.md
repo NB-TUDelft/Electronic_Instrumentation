@@ -122,7 +122,7 @@ Task prompts should:
 
 Prefer wording like:
 
-- “Record this clearly in your notepad, because it will make later comparison easier.”
+- “Record this clearly in your log book entry, because it will make later comparison easier.”
 
 Avoid wording like:
 

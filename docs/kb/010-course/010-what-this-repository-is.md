@@ -28,4 +28,4 @@ When you make a pedagogical trade-off, the priority order above breaks the tie: 
 
 * Second-year Nanobiology students. Most have no prior electronics background.
 * Working in pairs at the bench, in groups of four around a table for the comparison phase, and individually for homework.
-* Evaluated by Teaching Assistants via a Scientific Graphical Organizer (SGO) on BrightSpace.
+* Evaluated by Teaching Assistants via the log book entry handed in on BrightSpace.

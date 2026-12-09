@@ -7,11 +7,10 @@
 )
 
 #section("ANTICIPATE")
-#topic([Task A1: Predict the shunt clipper], "a1", height: 92pt)
-#topic([Task A2: Predict the biased clipper], "a2", height: 92pt)
-#topic([Task A3: Trace both bridge current paths], "a3", height: 92pt)
-#topic([Task A4: Choose a smoothing capacitor], "a4", height: 92pt)
-#topic([Task A5: Include the instrument grounds in your bridge], "a5", height: 92pt)
+#topic([Task A1: Predict the shunt clipper], "a1", height: 110pt)
+#topic([Task A2: Predict the biased clipper], "a2", height: 110pt)
+#topic([Task A3: Choose a smoothing capacitor], "a3", height: 110pt)
+#topic([Task A4: Include the instrument grounds in your bridge], "a4", height: 110pt)
 
 #pagebreak()
 #section("SIMULATE")

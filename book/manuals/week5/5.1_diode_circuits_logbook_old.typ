@@ -23,7 +23,7 @@
     [*Circuit*], [*Conduction rule*], [*Predicted feature*],
     [*Simulated feature*], [*Measured feature*], [*Best explanation of mismatch*],
   ),
-  ..dio("sc1", [Series clipper, 1 V]),
+  ..dio("sc1", [Series clipper, 1 V], sim: [not simulated]),
   ..dio("sh1", [Shunt clipper, 1 V]),
   ..dio("sh5", [Shunt clipper, 5 V]),
   ..dio("bias", [Biased clipper]),
