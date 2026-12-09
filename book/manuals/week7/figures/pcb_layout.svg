@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 380" width="380" height="380">
+  <defs>
+    <style>
+      .wire { fill: none; stroke: #111111; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .dot { fill: #111111; }
+      .terminal { fill: #ffffff; stroke: #111111; stroke-width: 2; }
+      .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 18px; fill: #111111; }
+      .sub { font-size: 13px; }
+    </style>
+
+    
+    <g id="coil-pair">
+      <line x1="-128" y1="0" x2="-104" y2="0" class="wire" />
+      <path d="M -104 0 A 8 10 0 0 1 -88 0 A 8 10 0 0 1 -72 0 A 8 10 0 0 1 -56 0 A 8 10 0 0 1 -40 0" class="wire" />
+      <circle cx="-39" cy="-14" r="2.8" class="dot" />
+      <line x1="-40" y1="0" x2="40" y2="0" class="wire" />
+      <circle cx="39" cy="-14" r="2.8" class="dot" />
+      <path d="M 40 0 A 8 10 0 0 1 56 0 A 8 10 0 0 1 72 0 A 8 10 0 0 1 88 0 A 8 10 0 0 1 104 0" class="wire" />
+      <line x1="104" y1="0" x2="128" y2="0" class="wire" />
+      <circle cx="-132" cy="0" r="4" class="terminal" />
+      <circle cx="132" cy="0" r="4" class="terminal" />
+    </g>
+  </defs>
+
+  
+  <rect width="380" height="380" fill="#ffffff" />
+
+  
+  <g transform="translate(190, 190)">
+    <use href="#coil-pair" transform="rotate(0)" />
+    <use href="#coil-pair" transform="rotate(-60)" />
+    <use href="#coil-pair" transform="rotate(60)" />
+  </g>
+
+  
+  <text x="32" y="190" text-anchor="middle" dominant-baseline="central" class="label">L<tspan dy="4" class="sub">1</tspan></text>
+  <text x="348" y="190" text-anchor="middle" dominant-baseline="central" class="label">L<tspan dy="4" class="sub">2</tspan></text>
+  <text x="112" y="328" text-anchor="middle" dominant-baseline="central" class="label">L<tspan dy="4" class="sub">3</tspan></text>
+  <text x="268" y="52" text-anchor="middle" dominant-baseline="central" class="label">L<tspan dy="4" class="sub">4</tspan></text>
+  <text x="268" y="328" text-anchor="middle" dominant-baseline="central" class="label">L<tspan dy="4" class="sub">5</tspan></text>
+  <text x="112" y="52" text-anchor="middle" dominant-baseline="central" class="label">L<tspan dy="4" class="sub">6</tspan></text>
+</svg>
