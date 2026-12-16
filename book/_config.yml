@@ -150,9 +150,6 @@ sphinx:
       noun: logbook
       brand: NB2420
       export_message: "Exported. Hand in this PDF on Brightspace. You can come back to change it and export again."
-      # Export PDF produces a flattened, Turnitin-readable PDF with the editable
-      # layer parked inside; hide the unflattened editable-copy menu item.
-      show_save_copy: false
       # No Print or Back item in the editor menu (Ctrl+P and the browser's
       # back button still work). Needs sphinx-typst-render 1.1.1 or newer.
       show_print: false
