@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 410" width="840" height="410">
+  <rect width="840" height="410" fill="#ffffff" />
+
+  <g fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    
+    <line x1="238" y1="55" x2="262" y2="55" />
+    <line x1="250" y1="55" x2="250" y2="75" />
+    <rect x="238" y="75" width="24" height="60" />
+    <line x1="250" y1="135" x2="250" y2="232" />
+
+    
+    <line x1="578" y1="55" x2="602" y2="55" />
+    <line x1="590" y1="55" x2="590" y2="75" />
+    <rect x="578" y="75" width="24" height="60" />
+    <line x1="590" y1="135" x2="590" y2="232" />
+
+    
+    <line x1="250" y1="185" x2="330" y2="185" />
+    <line x1="510" y1="185" x2="590" y2="185" />
+
+    
+    <line x1="330" y1="158" x2="330" y2="212" />
+    <line x1="510" y1="158" x2="510" y2="212" />
+
+    
+    <path d="M 330 158 L 360 158 A 15 17 0 0 1 390 158 A 15 17 0 0 1 420 158 A 15 17 0 0 1 450 158 A 15 17 0 0 1 480 158 L 510 158" />
+
+    
+    <path d="M 330 212 L 360 212 A 15 17 0 0 1 390 212 A 15 17 0 0 1 420 212 A 15 17 0 0 1 450 212 A 15 17 0 0 1 480 212 L 510 212" />
+
+    
+    <line x1="222" y1="232" x2="222" y2="288" />
+    <line x1="222" y1="248" x2="250" y2="232" />
+    <line x1="222" y1="272" x2="250" y2="288" />
+    <line x1="250" y1="288" x2="250" y2="345" />
+
+    
+    <line x1="232" y1="345" x2="268" y2="345" />
+    <line x1="239" y1="353" x2="261" y2="353" />
+    <line x1="245" y1="361" x2="255" y2="361" />
+
+    
+    <circle cx="80" cy="260" r="4.5" fill="#ffffff" />
+    <line x1="84.5" y1="260" x2="115" y2="260" />
+    <rect x="115" y="248" width="60" height="24" />
+    <line x1="175" y1="260" x2="222" y2="260" />
+
+    
+    <line x1="618" y1="232" x2="618" y2="288" />
+    <line x1="618" y1="248" x2="590" y2="232" />
+    <line x1="618" y1="272" x2="590" y2="288" />
+    <line x1="590" y1="288" x2="590" y2="345" />
+
+    
+    <line x1="572" y1="345" x2="608" y2="345" />
+    <line x1="579" y1="353" x2="601" y2="353" />
+    <line x1="585" y1="361" x2="595" y2="361" />
+
+    
+    <line x1="618" y1="260" x2="665" y2="260" />
+    <rect x="665" y="248" width="60" height="24" />
+    <line x1="725" y1="260" x2="755.5" y2="260" />
+    <circle cx="760" cy="260" r="4.5" fill="#ffffff" />
+  </g>
+
+  
+  <g fill="#111111">
+    
+    <circle cx="250" cy="185" r="3.5" />
+    <circle cx="590" cy="185" r="3.5" />
+
+    
+    <circle cx="482" cy="138" r="3.2" />
+    <circle cx="358" cy="192" r="3.2" />
+
+    
+    <polygon points="248.5,287 236.5,286.5 242,277.5" />
+
+    
+    <polygon points="591.5,287 603.5,286.5 598,277.5" />
+  </g>
+
+  
+  <g fill="#111111" font-family="Arial, Helvetica, sans-serif" font-size="18">
+    <text x="250" y="42" text-anchor="middle">+5V</text>
+    <text x="590" y="42" text-anchor="middle">+5V</text>
+
+    <text x="226" y="111" text-anchor="end">50 Ω</text>
+    <text x="614" y="111" text-anchor="start">50 Ω</text>
+
+    <text x="420" y="128" text-anchor="middle">L<tspan dy="4" font-size="13">1</tspan></text>
+    <text x="420" y="237" text-anchor="middle">L<tspan dy="4" font-size="13">2</tspan></text>
+
+    <text x="80" y="242" text-anchor="middle">GPIO</text>
+    <text x="760" y="242" text-anchor="middle">GPIO</text>
+
+    <text x="145" y="296" text-anchor="middle">270 Ω</text>
+    <text x="695" y="296" text-anchor="middle">270 Ω</text>
+
+    <text x="278" y="266" text-anchor="start">2N3904</text>
+
+    
+    <g font-size="15" font-weight="bold">
+      <text x="210" y="247" text-anchor="end">B</text>
+      <text x="262" y="231" text-anchor="start">C</text>
+      <text x="262" y="298" text-anchor="start">E</text>
+
+      <text x="630" y="247" text-anchor="start">B</text>
+      <text x="578" y="231" text-anchor="end">C</text>
+      <text x="578" y="298" text-anchor="end">E</text>
+    </g>
+  </g>
+</svg>

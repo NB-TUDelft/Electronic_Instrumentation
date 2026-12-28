@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 400" width="1160" height="400">
+  <rect width="1160" height="400" fill="#ffffff" />
+
+  <defs>
+    
+    <g id="star-arm">
+      <line x1="0" y1="0" x2="26" y2="0" fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round" />
+      <path d="M 26 0 A 9.5 11 0 0 1 45 0 A 9.5 11 0 0 1 64 0 A 9.5 11 0 0 1 83 0 A 9.5 11 0 0 1 102 0" fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+      <line x1="102" y1="0" x2="124" y2="0" fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round" />
+      <circle cx="128" cy="0" r="4" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+      <circle cx="23" cy="-14" r="3" fill="#111111" />
+    </g>
+  </defs>
+
+  
+  <g fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    
+    <line x1="238" y1="55" x2="262" y2="55" />
+    <line x1="250" y1="55" x2="250" y2="75" />
+    <rect x="238" y="75" width="24" height="60" />
+    <line x1="250" y1="135" x2="250" y2="232" />
+
+    
+    <line x1="578" y1="55" x2="602" y2="55" />
+    <line x1="590" y1="55" x2="590" y2="75" />
+    <rect x="578" y="75" width="24" height="60" />
+    <line x1="590" y1="135" x2="590" y2="232" />
+
+    
+    <line x1="250" y1="185" x2="278" y2="185" />
+    <path d="M 278 185 A 13.5 16 0 0 1 305 185 A 13.5 16 0 0 1 332 185 A 13.5 16 0 0 1 359 185 A 13.5 16 0 0 1 386 185" />
+    <line x1="386" y1="185" x2="454" y2="185" />
+    <path d="M 454 185 A 13.5 16 0 0 1 481 185 A 13.5 16 0 0 1 508 185 A 13.5 16 0 0 1 535 185 A 13.5 16 0 0 1 562 185" />
+    <line x1="562" y1="185" x2="590" y2="185" />
+
+    
+    <line x1="222" y1="232" x2="222" y2="288" />
+    <line x1="222" y1="248" x2="250" y2="232" />
+    <line x1="222" y1="272" x2="250" y2="288" />
+    <line x1="250" y1="288" x2="250" y2="345" />
+
+    
+    <line x1="232" y1="345" x2="268" y2="345" />
+    <line x1="239" y1="353" x2="261" y2="353" />
+    <line x1="245" y1="361" x2="255" y2="361" />
+
+    
+    <circle cx="80" cy="260" r="4.5" fill="#ffffff" />
+    <line x1="84.5" y1="260" x2="115" y2="260" />
+    <rect x="115" y="248" width="60" height="24" />
+    <line x1="175" y1="260" x2="222" y2="260" />
+
+    
+    <line x1="618" y1="232" x2="618" y2="288" />
+    <line x1="618" y1="248" x2="590" y2="232" />
+    <line x1="618" y1="272" x2="590" y2="288" />
+    <line x1="590" y1="288" x2="590" y2="345" />
+
+    
+    <line x1="572" y1="345" x2="608" y2="345" />
+    <line x1="579" y1="353" x2="601" y2="353" />
+    <line x1="585" y1="361" x2="595" y2="361" />
+
+    
+    <line x1="618" y1="260" x2="665" y2="260" />
+    <rect x="665" y="248" width="60" height="24" />
+    <line x1="725" y1="260" x2="755.5" y2="260" />
+    <circle cx="760" cy="260" r="4.5" fill="#ffffff" />
+  </g>
+
+  
+  <g fill="#111111">
+    
+    <circle cx="250" cy="185" r="3.5" />
+    <circle cx="590" cy="185" r="3.5" />
+
+    
+    <circle cx="395" cy="166" r="3.2" />
+    <circle cx="445" cy="166" r="3.2" />
+
+    
+    <polygon points="248.5,287 236.5,286.5 242,277.5" />
+    <polygon points="591.5,287 603.5,286.5 598,277.5" />
+  </g>
+
+  
+  <g transform="translate(965, 200)">
+    <use href="#star-arm" transform="rotate(0)" />          
+    <use href="#star-arm" transform="rotate(-60)" />        
+    <use href="#star-arm" transform="rotate(60)" />         
+    <use href="#star-arm" transform="scale(-1,1)" />        
+    <use href="#star-arm" transform="scale(-1,1) rotate(-60)" /> 
+    <use href="#star-arm" transform="scale(-1,1) rotate(60)" />  
+  </g>
+
+  
+  <g fill="#111111" font-family="Arial, Helvetica, sans-serif" font-size="18">
+    
+    <text x="250" y="42" text-anchor="middle">+5V</text>
+    <text x="590" y="42" text-anchor="middle">+5V</text>
+
+    <text x="226" y="111" text-anchor="end">50 Ω</text>
+    <text x="614" y="111" text-anchor="start">50 Ω</text>
+
+    <text x="332" y="218" text-anchor="middle">L<tspan dy="4" font-size="13">1</tspan></text>
+    <text x="508" y="218" text-anchor="middle">L<tspan dy="4" font-size="13">2</tspan></text>
+
+    <text x="80" y="242" text-anchor="middle">GPIO</text>
+    <text x="760" y="242" text-anchor="middle">GPIO</text>
+
+    <text x="145" y="296" text-anchor="middle">270 Ω</text>
+    <text x="695" y="296" text-anchor="middle">270 Ω</text>
+
+    <text x="278" y="266" text-anchor="start">2N3904</text>
+
+    <g font-size="15" font-weight="bold">
+      <text x="210" y="247" text-anchor="end">B</text>
+      <text x="262" y="231" text-anchor="start">C</text>
+      <text x="262" y="298" text-anchor="start">E</text>
+
+      <text x="630" y="247" text-anchor="start">B</text>
+      <text x="578" y="231" text-anchor="end">C</text>
+      <text x="578" y="298" text-anchor="end">E</text>
+    </g>
+
+    
+    <text x="822" y="206" text-anchor="end">L<tspan dy="4" font-size="13">1</tspan></text>
+    <text x="1108" y="206" text-anchor="start">L<tspan dy="4" font-size="13">2</tspan></text>
+    <text x="893" y="336" text-anchor="middle">L<tspan dy="4" font-size="13">3</tspan></text>
+    <text x="1037" y="72" text-anchor="middle">L<tspan dy="4" font-size="13">4</tspan></text>
+    <text x="1037" y="336" text-anchor="middle">L<tspan dy="4" font-size="13">5</tspan></text>
+    <text x="893" y="72" text-anchor="middle">L<tspan dy="4" font-size="13">6</tspan></text>
+  </g>
+</svg>
